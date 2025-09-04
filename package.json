@@ -1,0 +1,15 @@
+{
+  "name": "coolnodeapp",
+  "version": "1.0.0",
+  "description": "np",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "start": "node app.js",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  }
+}
